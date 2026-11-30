@@ -1,6 +1,138 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "text": "Amazon launches AI office apps to challenge Microsoft and Google (The Verge, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "The Download: AI’s prediction revolution and Starlink’s Iran controversy (MIT Technology Review, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Greater Zurich: A frontier lab for physical AI (MIT Technology Review, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Three questions facing Nvidia's Jensen Huang as he appears before Congress (BBC Technology, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Jensen's 11-day vacation woke people up to the fragility of the AI industry (The Register, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "AI learns from us. How can we learn from AI? (MIT Technology Review, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of (Wired, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI (Wired, 30 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Scientist, 100, protects rare plant 70 years on (BBC Science, 30 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Microsoft binning Telnet client in future Windows release (The Register, 30 Nov 2026)",
+      "topic": "Tech news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "APOD: 2026 November 30 – Supermoon Before Star Cluster (NASA, 30 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature (ScienceDaily, 30 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Scientists discover something unexpected in 1,000-year-old melon seeds (ScienceDaily, 30 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-30"
+    },
+    {
+      "text": "Whatever you do with AI, don’t use it to secretly record your dates (TechCrunch, 29 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "How do AI note-taking earbuds work? (Engadget, 29 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "How to use Gemini on Apple's CarPlay (Engadget, 29 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 (NASA, 29 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today (ZDNET, 29 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "Early humans collected strange stones 500,000 years ago. Scientists may know why (ScienceDaily, 29 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "Ice at Mars’ north pole is far cleaner than scientists thought (ScienceDaily, 29 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "Blue Planet III shows thriving bluefin tuna (BBC Science, 29 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
+    {
+      "text": "LSD and psilocybin leave surprisingly different marks on the brain (ScienceDaily, 29 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-29"
+    },
     {
       "text": "The stone that helped Darwin study earthworms (BBC Science, 29 Nov 2026)",
       "topic": "Science news",
@@ -74,13 +206,13 @@
       "asof": "2026-11-27"
     },
     {
-      "text": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil (ScienceDaily, 27 Nov 2026)",
+      "text": "APOD: 2026 November 27 – The Moon Watchers (NASA, 27 Nov 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-11-27"
     },
     {
-      "text": "APOD: 2026 November 27 – The Moon Watchers (NASA, 27 Nov 2026)",
+      "text": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil (ScienceDaily, 27 Nov 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-11-27"
@@ -128,12 +260,6 @@
       "asof": "2026-11-26"
     },
     {
-      "text": "For decades, scientists may have misunderstood how brain cells work (ScienceDaily, 26 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-26"
-    },
-    {
       "text": "Nvidia hits pause on chip shipments to Southeast Asia (TechCrunch, 26 Nov 2026)",
       "topic": "AI news",
       "news": true,
@@ -146,12 +272,6 @@
       "asof": "2026-11-26"
     },
     {
-      "text": "This 345-million-year-old fossil had scientists fooled for decades (ScienceDaily, 26 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-26"
-    },
-    {
       "text": "Musk's plan to send a million SpaceX data satellites into space approved (BBC Science, 26 Nov 2026)",
       "topic": "Science news",
       "news": true,
@@ -160,6 +280,18 @@
     {
       "text": "India’s government ponders cradle to grave AI oversight (The Register, 26 Nov 2026)",
       "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-26"
+    },
+    {
+      "text": "For decades, scientists may have misunderstood how brain cells work (ScienceDaily, 26 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-26"
+    },
+    {
+      "text": "This 345-million-year-old fossil had scientists fooled for decades (ScienceDaily, 26 Nov 2026)",
+      "topic": "Science news",
       "news": true,
       "asof": "2026-11-26"
     },
@@ -230,37 +362,7 @@
       "asof": "2026-11-25"
     },
     {
-      "text": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks (TechCrunch, 25 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "FCC approves SpaceX plan to put AI data centers in space (TechCrunch, 25 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
       "text": "Moment Nasa spacecraft hit asteroid - and what happened next (BBC Science, 25 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work (TechCrunch, 25 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it (TechCrunch, 25 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement (NASA, 25 Nov 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-11-25"
@@ -274,18 +376,6 @@
     {
       "text": "Gen Z is the least interested in AI at work – and it’s not even close (ZDNET, 25 Nov 2026)",
       "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "NASA Eyes Crop Candidates for Future Menus (NASA, 25 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater (BBC Science, 25 Nov 2026)",
-      "topic": "Science news",
       "news": true,
       "asof": "2026-11-25"
     },
@@ -308,25 +398,67 @@
       "asof": "2026-11-25"
     },
     {
-      "text": "AI may soon change what it means to be a theoretical physicist (Ars Technica, 25 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
       "text": "EA adds AI-generated John Motson to FC 27 video game (BBC Technology, 25 Nov 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-11-25"
     },
     {
-      "text": "AI is straining America’s open records systems (MIT Technology Review, 25 Nov 2026)",
+      "text": "US attorney general dodges questions about Nvidia investigation (BBC Technology, 25 Nov 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-11-25"
     },
     {
-      "text": "US attorney general dodges questions about Nvidia investigation (BBC Technology, 25 Nov 2026)",
+      "text": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks (TechCrunch, 25 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "FCC approves SpaceX plan to put AI data centers in space (TechCrunch, 25 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work (TechCrunch, 25 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it (TechCrunch, 25 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement (NASA, 25 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "NASA Eyes Crop Candidates for Future Menus (NASA, 25 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater (BBC Science, 25 Nov 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "AI may soon change what it means to be a theoretical physicist (Ars Technica, 25 Nov 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-11-25"
+    },
+    {
+      "text": "AI is straining America’s open records systems (MIT Technology Review, 25 Nov 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-11-25"
@@ -408,138 +540,6 @@
       "topic": "Science news",
       "news": true,
       "asof": "2026-11-25"
-    },
-    {
-      "text": "China's Shenzhou-24 carries Pakistan's first astronaut into space (BBC Science, 25 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion (TechCrunch, 25 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-25"
-    },
-    {
-      "text": "I gave Gemini access to my Wallet, and it immediately started saving me money (ZDNET, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Faisal Islam: Fears over the AI boom haven't gone away (BBC Technology, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "The Download: AI’s gas power boom and a consciousness reality check (MIT Technology Review, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping (The Register, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "An AI coding agent, a browser, and a Mac tool found a financial firm's access key in under 6 minutes (The Register, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Microsoft refreshes Copilot app search for users without an AI subscription (The Register, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police (Wired, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema (NASA, 24 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "A black hole the size of an atom could destroy an entire star (ScienceDaily, 24 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "11 Things Jensen Huang Actually Said at His First All-Hands Back at Nvidia (Wired, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return (Wired, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving (Wired, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "US blacklists Megaspeed hours after Jensen Huang returns to Nvidia (The Register, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Claude Ship puts AI at the helm of pull request approvals (The Register, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past (ScienceDaily, 24 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Earth’s ancient oceans may have fooled scientists about its oxygen history (ScienceDaily, 24 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Even the best AI agents struggle with everyday life (TechCrunch, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse (TechCrunch, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Maple raises $5.3M to build AI products that protect your data, even from itself (TechCrunch, 24 Nov 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-11-24"
-    },
-    {
-      "text": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom (NASA, 24 Nov 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-11-24"
     }
   ]
 }
