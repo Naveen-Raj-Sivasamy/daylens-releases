@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "text": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind (NASA, 6 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-06"
+    },
+    {
+      "text": "OpenAI and Anthropic say their discovery prompted US encryption warning (BBC Technology, 5 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
+      "text": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ (TechCrunch, 5 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
+      "text": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography (The Verge, 5 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
+      "text": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (TechCrunch, 5 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
+      "text": "Scientists finally crack the secret code of a 400-year-old shipwreck lock (ScienceDaily, 5 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
+      "text": "Pebble’s $75 ring puts AI agents at your fingertips (TechCrunch, 5 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
+      "text": "Vagueposting Is Fueling AI-Related Encryption Panic (Wired, 5 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
     {
       "text": "Keep AI under human control or risk extinction, Anthropic investor warns (BBC Technology, 5 Dec 2026)",
       "topic": "AI news",
@@ -32,6 +80,12 @@
       "asof": "2026-12-05"
     },
     {
+      "text": "Archaeologists discover 40,000-year-old masterpieces named “find of the year” (ScienceDaily, 5 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-05"
+    },
+    {
       "text": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues (TechCrunch, 5 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -44,8 +98,8 @@
       "asof": "2026-12-05"
     },
     {
-      "text": "YouTube is cutting off AI music from subscription revenue (Engadget, 4 Dec 2026)",
-      "topic": "AI news",
+      "text": "An extinct human species survived where scientists thought it couldn’t (ScienceDaily, 4 Dec 2026)",
+      "topic": "Science news",
       "news": true,
       "asof": "2026-12-04"
     },
@@ -212,13 +266,19 @@
       "asof": "2026-12-04"
     },
     {
-      "text": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate (TechCrunch, 4 Dec 2026)",
+      "text": "Australian university and ad agency create a font AI can’t read (The Register, 4 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-04"
     },
     {
-      "text": "Australian university and ad agency create a font AI can’t read (The Register, 4 Dec 2026)",
+      "text": "YouTube is cutting off AI music from subscription revenue (Engadget, 4 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-04"
+    },
+    {
+      "text": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate (TechCrunch, 4 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-04"
@@ -248,25 +308,13 @@
       "asof": "2026-12-03"
     },
     {
-      "text": "Meta won't rule out a phone-like device for Muse AI (Engadget, 3 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-03"
-    },
-    {
-      "text": "First Portion of NASA Hybrid Jet Engine Project Yields Successes (NASA, 3 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-03"
-    },
-    {
       "text": "Massive study of 1.1 million people reveals how DNA helps shape your personality (ScienceDaily, 3 Dec 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-12-03"
     },
     {
-      "text": "Tech companies issue urgent call for advanced security over AI threat (BBC Technology, 3 Dec 2026)",
+      "text": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt (Wired, 3 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-03"
@@ -284,7 +332,25 @@
       "asof": "2026-12-03"
     },
     {
-      "text": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt (Wired, 3 Dec 2026)",
+      "text": "Meet the people working to save NI's coastline from climate change (BBC Science, 3 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-03"
+    },
+    {
+      "text": "Meta won't rule out a phone-like device for Muse AI (Engadget, 3 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-03"
+    },
+    {
+      "text": "First Portion of NASA Hybrid Jet Engine Project Yields Successes (NASA, 3 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-03"
+    },
+    {
+      "text": "Tech companies issue urgent call for advanced security over AI threat (BBC Technology, 3 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-03"
@@ -298,12 +364,6 @@
     {
       "text": "Character.AI reaches a deal to sell what's left of its brand and business (Engadget, 3 Dec 2026)",
       "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-03"
-    },
-    {
-      "text": "Meet the people working to save NI's coastline from climate change (BBC Science, 3 Dec 2026)",
-      "topic": "Science news",
       "news": true,
       "asof": "2026-12-03"
     },
@@ -434,13 +494,13 @@
       "asof": "2026-12-03"
     },
     {
-      "text": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon (Wired, 2 Dec 2026)",
+      "text": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals (MIT Technology Review, 2 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-02"
     },
     {
-      "text": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals (MIT Technology Review, 2 Dec 2026)",
+      "text": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon (Wired, 2 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-02"
@@ -477,66 +537,6 @@
     },
     {
       "text": "Yale scientists develop brain-computer interface that lets you play video games with your mind (ScienceDaily, 2 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "AI Has So Many Problems. Local AI Might Solve Them All (Wired, 2 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "Institute unsure AI-assisted mathematician can claim $1m prize (BBC Technology, 2 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "NASA captures a restless Russian volcano rising above a sea of clouds (ScienceDaily, 2 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "Scientists grow potatoes in simulated Moon soil with remarkable results (ScienceDaily, 2 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers (The Register, 2 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’ (TechCrunch, 2 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "Google says its new Gemini 4 voice model is faster — and can speak before you do (The Verge, 2 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data (The Register, 2 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline (NASA, 2 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-02"
-    },
-    {
-      "text": "NASA Town Hall Schedule at AGU Fall Meeting (NASA, 2 Dec 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-12-02"
