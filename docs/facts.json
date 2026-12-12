@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
-      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio (The Verge, 11 Dec 2026)",
+      "text": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers (TechCrunch, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "OpenAI reportedly sees major revenue slowdown (TechCrunch, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "OpenAI’s new water and power numbers are missing the big picture (The Verge, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "Director Brad Bird on Ray Gunn, AI and his advice to new animators (Engadget, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans? (Engadget, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision (ScienceDaily, 12 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "AI Security Risks Have Created a ‘Closing Window of Peril’ (Wired, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image (ScienceDaily, 12 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "Rare bats get £260,000 home renovation to protect species (BBC Science, 12 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "AI fan films have none of their low-budget predecessors’ human charm (The Verge, 11 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-11"
+    },
+    {
+      "text": "Meta, Nvidia team up to juice PyTorch training performance for Muse (The Register, 11 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-11"
+    },
+    {
+      "text": "Ars is looking to hire a senior AI reporter—apply if that's you! (Ars Technica, 11 Dec 2026)",
+      "topic": "Appointment",
+      "news": true,
+      "asof": "2026-12-11"
+    },
+    {
+      "text": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models (The Register, 11 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-11"
@@ -86,19 +158,13 @@
       "asof": "2026-12-11"
     },
     {
-      "text": "Here is Jensen Huang’s plan to stop Nvidia chip diversion (TechCrunch, 10 Dec 2026)",
+      "text": "OpenAI says GPT-6.3 Astra now natively understands video and audio (The Verge, 11 Dec 2026)",
       "topic": "AI news",
       "news": true,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     {
-      "text": "Google engineer resigns over ‘reckless pace of AI development’ (TechCrunch, 10 Dec 2026)",
-      "topic": "Appointment",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise (TechCrunch, 10 Dec 2026)",
+      "text": "Here is Jensen Huang’s plan to stop Nvidia chip diversion (TechCrunch, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
@@ -110,37 +176,13 @@
       "asof": "2026-12-10"
     },
     {
-      "text": "Is Nvidia Too Big to Fail? (Wired, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
       "text": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. (Ars Technica, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
     },
     {
-      "text": "Adobe announces integration with Meta's Muse AI agent (Engadget, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
       "text": "AI firms want Australia to change copyright laws - artists are crying foul (BBC Technology, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "Gemini in Chrome can now automatically apply saved AI skills (TechCrunch, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans (Wired, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
@@ -158,18 +200,6 @@
       "asof": "2026-12-10"
     },
     {
-      "text": "Gemini Notebook upgrade promises 93% fewer hallucinations (Ars Technica, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "Instinct brings its AI agent to Google Messages with RCS support (TechCrunch, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
       "text": "Frontier AI agents keep mum about past indiscretions (The Register, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -177,12 +207,6 @@
     },
     {
       "text": "ChatGPT spots man is having stroke in chat about tech support (BBC Technology, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps (Wired, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
@@ -218,25 +242,7 @@
       "asof": "2026-12-10"
     },
     {
-      "text": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC Technology, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
       "text": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity (The Register, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing (Wired, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient (The Register, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
@@ -250,6 +256,78 @@
     {
       "text": "Why this super El Niño is raising new questions about our changing climate (BBC Science, 10 Dec 2026)",
       "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Google engineer resigns over ‘reckless pace of AI development’ (TechCrunch, 10 Dec 2026)",
+      "topic": "Appointment",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise (TechCrunch, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Is Nvidia Too Big to Fail? (Wired, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Adobe announces integration with Meta's Muse AI agent (Engadget, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Gemini in Chrome can now automatically apply saved AI skills (TechCrunch, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans (Wired, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Gemini Notebook upgrade promises 93% fewer hallucinations (Ars Technica, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Instinct brings its AI agent to Google Messages with RCS support (TechCrunch, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps (Wired, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC Technology, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing (Wired, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient (The Register, 10 Dec 2026)",
+      "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
     },
@@ -332,12 +410,6 @@
       "asof": "2026-12-09"
     },
     {
-      "text": "Most workers say babysitting AI agents is more hassle than just doing the job (The Register, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
       "text": "A landmark report forecast AI doom by 2030. We checked if it’s on track (MIT Technology Review, 9 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -374,13 +446,19 @@
       "asof": "2026-12-09"
     },
     {
-      "text": "Scotland's climate risk outpacing preparedness, advisors warn (BBC Science, 9 Dec 2026)",
+      "text": "Man starts seeing his cat’s eyes on human faces after brain surgery (ScienceDaily, 9 Dec 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-12-09"
     },
     {
-      "text": "Man starts seeing his cat’s eyes on human faces after brain surgery (ScienceDaily, 9 Dec 2026)",
+      "text": "Most workers say babysitting AI agents is more hassle than just doing the job (The Register, 9 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-09"
+    },
+    {
+      "text": "Scotland's climate risk outpacing preparedness, advisors warn (BBC Science, 9 Dec 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-12-09"
@@ -459,84 +537,6 @@
     },
     {
       "text": "Megaspeed denies links to man accused of diverting Nvidia chips to China (BBC Technology, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "AI appetite pushes colocation revenue past $20B a quarter (The Register, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Scale Across the New Era of AI Networking (The Register, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Amazon Bee Eclipse Review: AI Notetaking Assistant (Wired, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Bee Eclipse review: A $100 AI note-taker with lots of room for improvement (Engadget, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "AI warning from doctors as families blame ChatGPT for sons' deaths (BBC Technology, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Anthropic tries to block Claude AI from being used to crack security systems (BBC Technology, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "New York Is Using AI to Clean Up ‘Policy Sludge’ (Wired, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "AI may have become dangerously radioactive, Microsoft president warns (The Register, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals (TechCrunch, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot (TechCrunch, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight (NASA, 9 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "AgentPhone raises $4.5M to give AI agents their own phone numbers (TechCrunch, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work (TechCrunch, 9 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-09"
