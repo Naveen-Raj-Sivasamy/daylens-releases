@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "text": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year (NASA, 13 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "There’s more to the AI viking slop that’s circulating the internet (TechCrunch, 13 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "Researchers found that video games like Tetris can hinder AI cyberattacks (TechCrunch, 13 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "Global fossil fuel emissions are finally falling, but there’s a catch (ScienceDaily, 13 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "Rare species of spider found in Wales for the first time (BBC Science, 13 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars (ScienceDaily, 13 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "Astronomers discover a record-breaking pair of supermassive black holes (ScienceDaily, 13 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here (Wired, 13 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "Scientists crack nature’s secret recipe for a lifesaving cancer drug (ScienceDaily, 13 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-13"
+    },
+    {
+      "text": "Researchers derailed AI cyberattacks with video games (The Verge, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
+    },
     {
       "text": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers (TechCrunch, 12 Dec 2026)",
       "topic": "AI news",
@@ -15,18 +75,6 @@
     },
     {
       "text": "OpenAI’s new water and power numbers are missing the big picture (The Verge, 12 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-12"
-    },
-    {
-      "text": "Director Brad Bird on Ray Gunn, AI and his advice to new animators (Engadget, 12 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-12"
-    },
-    {
-      "text": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans? (Engadget, 12 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-12"
@@ -56,10 +104,16 @@
       "asof": "2026-12-12"
     },
     {
-      "text": "AI fan films have none of their low-budget predecessors’ human charm (The Verge, 11 Dec 2026)",
+      "text": "Director Brad Bird on Ray Gunn, AI and his advice to new animators (Engadget, 12 Dec 2026)",
       "topic": "AI news",
       "news": true,
-      "asof": "2026-12-11"
+      "asof": "2026-12-12"
+    },
+    {
+      "text": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans? (Engadget, 12 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-12"
     },
     {
       "text": "Meta, Nvidia team up to juice PyTorch training performance for Muse (The Register, 11 Dec 2026)",
@@ -152,6 +206,12 @@
       "asof": "2026-12-11"
     },
     {
+      "text": "AI fan films have none of their low-budget predecessors’ human charm (The Verge, 11 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-11"
+    },
+    {
       "text": "Nvidia’s stock gives back its Huang bump entirely (TechCrunch, 11 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -162,18 +222,6 @@
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-11"
-    },
-    {
-      "text": "Here is Jensen Huang’s plan to stop Nvidia chip diversion (TechCrunch, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
-    },
-    {
-      "text": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model (Wired, 10 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-10"
     },
     {
       "text": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. (Ars Technica, 10 Dec 2026)",
@@ -243,6 +291,18 @@
     },
     {
       "text": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity (The Register, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "Here is Jensen Huang’s plan to stop Nvidia chip diversion (TechCrunch, 10 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-10"
+    },
+    {
+      "text": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model (Wired, 10 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-10"
@@ -428,6 +488,12 @@
       "asof": "2026-12-09"
     },
     {
+      "text": "4 skills security pros need now that AI rewrote all the job descriptions (ZDNET, 9 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-09"
+    },
+    {
       "text": "Mysterious snake collected in 1965 turns out to be an entirely new species (ScienceDaily, 9 Dec 2026)",
       "topic": "Science news",
       "news": true,
@@ -436,12 +502,6 @@
     {
       "text": "James Webb reveals the surprisingly rocky past of giant gas planets (ScienceDaily, 9 Dec 2026)",
       "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "4 skills security pros need now that AI rewrote all the job descriptions (ZDNET, 9 Dec 2026)",
-      "topic": "AI news",
       "news": true,
       "asof": "2026-12-09"
     },
@@ -478,66 +538,6 @@
     {
       "text": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life (NASA, 9 Dec 2026)",
       "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal (Wired, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "NASA Awards Moon Base Transportation Engineering Support Contract (NASA, 9 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China (Ars Technica, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp (Engadget, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use (Wired, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "NASA Upgrades Weather Models for Weeks, Months Ahead (NASA, 9 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "NASA Invites Media to Artemis III Short Stack Tanking Test (NASA, 9 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair (NASA, 9 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Americans have majorly soured on AI this year, Pew poll finds (Engadget, 9 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-09"
-    },
-    {
-      "text": "Megaspeed denies links to man accused of diverting Nvidia chips to China (BBC Technology, 9 Dec 2026)",
-      "topic": "AI news",
       "news": true,
       "asof": "2026-12-09"
     }
