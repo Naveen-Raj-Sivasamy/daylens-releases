@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "text": "I asked an AI bot to make my phone calls. Here's what happened (BBC Technology, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "The year AI got better, and the backlash got worse (The Verge, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "How AI solved a 200-year-old art mystery in less than 30 minutes (Engadget, 19 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-19"
+    },
+    {
+      "text": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ (TechCrunch, 19 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-19"
+    },
+    {
+      "text": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? (TechCrunch, 19 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-19"
+    },
+    {
+      "text": "The ‘Dune’ Universe Hates AI Weapons. We All Should (Wired, 19 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-19"
+    },
+    {
+      "text": "Of course AI can’t make GTA VI (The Verge, 19 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-19"
+    },
     {
       "text": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse (TechCrunch, 18 Dec 2026)",
       "topic": "AI news",
@@ -20,12 +62,6 @@
       "asof": "2026-12-18"
     },
     {
-      "text": "Fender changes its online store's instructions for AI agents after accusations of prompt injection (Engadget, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
       "text": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension (TechCrunch, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -39,12 +75,6 @@
     },
     {
       "text": "Open-weight models as good as frontier LLMs for diagnosing outages (The Register, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking (Engadget, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
@@ -110,12 +140,6 @@
       "asof": "2026-12-18"
     },
     {
-      "text": "ChatGPT's voice mode can see now too (Engadget, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
       "text": "OpenAI adds live video chat to ChatGPT (TechCrunch, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -140,25 +164,19 @@
       "asof": "2026-12-18"
     },
     {
-      "text": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries (Engadget, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
       "text": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors (Wired, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
     },
     {
-      "text": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors (Wired, 18 Dec 2026)",
+      "text": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance (Wired, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
     },
     {
-      "text": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance (Wired, 18 Dec 2026)",
+      "text": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors (Wired, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
@@ -171,12 +189,6 @@
     },
     {
       "text": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say (Wired, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents (Engadget, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
@@ -213,6 +225,36 @@
     },
     {
       "text": "Secure hybrid clouds and AI workloads with next-gen software firewalls (The Register, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "Fender changes its online store's instructions for AI agents after accusations of prompt injection (Engadget, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking (Engadget, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "ChatGPT's voice mode can see now too (Engadget, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries (Engadget, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents (Engadget, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
@@ -260,12 +302,6 @@
       "asof": "2026-12-17"
     },
     {
-      "text": "Lutnick stands by embattled Nvidia CEO Jensen Huang (TechCrunch, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
       "text": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter (The Register, 17 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -278,25 +314,7 @@
       "asof": "2026-12-17"
     },
     {
-      "text": "LG announces \"AI sidekick\" software for its 2027 monitors (Ars Technica, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
       "text": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s (Wired, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "Mistral takes aim at China’s open AI dominance with 2 new models (TechCrunch, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI (Wired, 17 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-17"
@@ -346,6 +364,30 @@
     {
       "text": "NASA’s Roman Space Telescope just captured 300 million stars in a single image (ScienceDaily, 17 Dec 2026)",
       "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "Lutnick stands by embattled Nvidia CEO Jensen Huang (TechCrunch, 17 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "LG announces \"AI sidekick\" software for its 2027 monitors (Ars Technica, 17 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "Mistral takes aim at China’s open AI dominance with 2 new models (TechCrunch, 17 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI (Wired, 17 Dec 2026)",
+      "topic": "AI news",
       "news": true,
       "asof": "2026-12-17"
     },
@@ -495,48 +537,6 @@
     },
     {
       "text": "The Download: The internet’s bot takeover and introducing AI @ Work (MIT Technology Review, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift (ZDNET, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Modernizing enterprise infrastructure for AI (MIT Technology Review, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "146,000-year-old discovery reveals the hidden genius of ancient humans (ScienceDaily, 16 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim (NASA, 16 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Google to pay record $1bn over 'pushing' AI tools on children and schools (BBC Technology, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared (Wired, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools (Ars Technica, 16 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-16"
