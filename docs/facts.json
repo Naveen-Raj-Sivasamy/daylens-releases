@@ -1,11 +1,29 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
-      "text": "I asked an AI bot to make my phone calls. Here's what happened (BBC Technology, 20 Dec 2026)",
+      "text": "OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC Technology, 21 Dec 2026)",
       "topic": "AI news",
       "news": true,
-      "asof": "2026-12-20"
+      "asof": "2026-12-21"
+    },
+    {
+      "text": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy (NASA, 21 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-21"
+    },
+    {
+      "text": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry (The Verge, 21 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-21"
+    },
+    {
+      "text": "In India, astrology apps have overtaken dating apps, with a boost from AI (TechCrunch, 21 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-21"
     },
     {
       "text": "The year AI got better, and the backlash got worse (The Verge, 20 Dec 2026)",
@@ -14,10 +32,52 @@
       "asof": "2026-12-20"
     },
     {
-      "text": "How AI solved a 200-year-old art mystery in less than 30 minutes (Engadget, 19 Dec 2026)",
+      "text": "Why iOS is hiding an invisible watermark in your AI-edited photos (Engadget, 20 Dec 2026)",
       "topic": "AI news",
       "news": true,
-      "asof": "2026-12-19"
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "‘Dune’ director says ‘there’s no AI in the film’ (TechCrunch, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "3 cool AI features you can try on your Apple Watch (Engadget, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "Timothée Chalamet closes SNL with a plea for AI guardrails (TechCrunch, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld (TechCrunch, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics (The Verge, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up (Wired, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
+    },
+    {
+      "text": "I asked an AI bot to make my phone calls. Here's what happened (BBC Technology, 20 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-20"
     },
     {
       "text": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ (TechCrunch, 19 Dec 2026)",
@@ -44,6 +104,12 @@
       "asof": "2026-12-19"
     },
     {
+      "text": "How AI solved a 200-year-old art mystery in less than 30 minutes (Engadget, 19 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-19"
+    },
+    {
       "text": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse (TechCrunch, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -56,25 +122,7 @@
       "asof": "2026-12-18"
     },
     {
-      "text": "ChatGPT’s Skydive voice control is now on Windows (The Verge, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
       "text": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension (TechCrunch, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. (TechCrunch, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "Open-weight models as good as frontier LLMs for diagnosing outages (The Register, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
@@ -116,12 +164,6 @@
       "asof": "2026-12-18"
     },
     {
-      "text": "If Google can turn off AI Overviews for school kids, what about the rest of us? (The Register, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
       "text": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks (ZDNET, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -130,24 +172,6 @@
     {
       "text": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen (Ars Technica, 18 Dec 2026)",
       "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense (The Register, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "OpenAI adds live video chat to ChatGPT (TechCrunch, 18 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-18"
-    },
-    {
-      "text": "NASA Announces New Awards for 11 Innovative Aerospace Concepts (NASA, 18 Dec 2026)",
-      "topic": "Science news",
       "news": true,
       "asof": "2026-12-18"
     },
@@ -170,13 +194,13 @@
       "asof": "2026-12-18"
     },
     {
-      "text": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance (Wired, 18 Dec 2026)",
+      "text": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors (Wired, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
     },
     {
-      "text": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors (Wired, 18 Dec 2026)",
+      "text": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance (Wired, 18 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-18"
@@ -201,6 +225,48 @@
     },
     {
       "text": "Scientists discover a hidden threat to the Arctic’s elusive narwhals (ScienceDaily, 18 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "ChatGPT’s Skydive voice control is now on Windows (The Verge, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. (TechCrunch, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "Open-weight models as good as frontier LLMs for diagnosing outages (The Register, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "If Google can turn off AI Overviews for school kids, what about the rest of us? (The Register, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense (The Register, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "OpenAI adds live video chat to ChatGPT (TechCrunch, 18 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-18"
+    },
+    {
+      "text": "NASA Announces New Awards for 11 Innovative Aerospace Concepts (NASA, 18 Dec 2026)",
       "topic": "Science news",
       "news": true,
       "asof": "2026-12-18"
@@ -296,25 +362,7 @@
       "asof": "2026-12-17"
     },
     {
-      "text": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements (The Register, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter (The Register, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
       "text": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own (Wired, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s (Wired, 17 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-17"
@@ -364,6 +412,24 @@
     {
       "text": "NASA’s Roman Space Telescope just captured 300 million stars in a single image (ScienceDaily, 17 Dec 2026)",
       "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements (The Register, 17 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter (The Register, 17 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-17"
+    },
+    {
+      "text": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s (Wired, 17 Dec 2026)",
+      "topic": "AI news",
       "news": true,
       "asof": "2026-12-17"
     },
@@ -474,72 +540,6 @@
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-17"
-    },
-    {
-      "text": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It (Wired, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis (Wired, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "How Higgsfield built a fast-growing business around AI video (TechCrunch, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "The Justice Department was targeted in an AI-powered cyberattack (Engadget, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "Meta’s Muse can now make images and videos, so brace for holiday AI slop (TechCrunch, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive (TechCrunch, 17 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-17"
-    },
-    {
-      "text": "Strava’s new chatbot will discuss your fitness data with you (ZDNET, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Want to run lightweight local AI? This Linux distro requires no GPU (ZDNET, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Galaxy discovery casts light on how stars form (BBC Science, 16 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access (ZDNET, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
-    },
-    {
-      "text": "The Download: The internet’s bot takeover and introducing AI @ Work (MIT Technology Review, 16 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-16"
     }
   ]
 }
