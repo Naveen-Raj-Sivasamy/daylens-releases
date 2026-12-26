@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "text": "German voice actors who fear being dubbed out of existence by AI (BBC Technology, 26 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-26"
+    },
+    {
+      "text": "2026 was the year AI pace-quitting became a thing (TechCrunch, 25 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-25"
+    },
+    {
+      "text": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways (ScienceDaily, 25 Dec 2026)",
+      "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-25"
+    },
     {
       "text": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel (NASA, 25 Dec 2026)",
       "topic": "Science news",
@@ -56,12 +74,6 @@
       "asof": "2026-12-24"
     },
     {
-      "text": "OpenAI resumes testing model that wrote poetry and held a wedding (The Verge, 24 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-24"
-    },
-    {
       "text": "Scientists discover a surprisingly human trait in baboons (ScienceDaily, 24 Dec 2026)",
       "topic": "Science news",
       "news": true,
@@ -94,6 +106,12 @@
     {
       "text": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays (NASA, 24 Dec 2026)",
       "topic": "Science news",
+      "news": true,
+      "asof": "2026-12-24"
+    },
+    {
+      "text": "OpenAI resumes testing model that wrote poetry and held a wedding (The Verge, 24 Dec 2026)",
+      "topic": "AI news",
       "news": true,
       "asof": "2026-12-24"
     },
@@ -158,12 +176,6 @@
       "asof": "2026-12-23"
     },
     {
-      "text": "That AI wearable you don't like just got worse (again) (Engadget, 23 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-23"
-    },
-    {
       "text": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission (NASA, 23 Dec 2026)",
       "topic": "Science news",
       "news": true,
@@ -218,6 +230,12 @@
       "asof": "2026-12-23"
     },
     {
+      "text": "That AI wearable you don't like just got worse (again) (Engadget, 23 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-23"
+    },
+    {
       "text": "Anthropic’s AI models could get better at evading oversight, safety researchers warn (The Verge, 23 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -255,12 +273,6 @@
     },
     {
       "text": "I tried Google Home’s big December update – now Gemini gets to the point (ZDNET, 22 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-22"
-    },
-    {
-      "text": "Friend’s AI pendant now does errands — for a whopping $999 a month (TechCrunch, 22 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-22"
@@ -333,6 +345,12 @@
     },
     {
       "text": "The missing middle of AI infrastructure (The Register, 22 Dec 2026)",
+      "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-22"
+    },
+    {
+      "text": "Friend’s AI pendant now does errands — for a whopping $999 a month (TechCrunch, 22 Dec 2026)",
       "topic": "AI news",
       "news": true,
       "asof": "2026-12-22"
@@ -458,12 +476,6 @@
       "asof": "2026-12-21"
     },
     {
-      "text": "Scientists discover a bizarre worm that deletes 61% of its own DNA (ScienceDaily, 21 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-21"
-    },
-    {
       "text": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers (Wired, 21 Dec 2026)",
       "topic": "AI news",
       "news": true,
@@ -472,6 +484,12 @@
     {
       "text": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work (Wired, 21 Dec 2026)",
       "topic": "AI news",
+      "news": true,
+      "asof": "2026-12-21"
+    },
+    {
+      "text": "Scientists discover a bizarre worm that deletes 61% of its own DNA (ScienceDaily, 21 Dec 2026)",
+      "topic": "Science news",
       "news": true,
       "asof": "2026-12-21"
     },
@@ -520,24 +538,6 @@
     {
       "text": "OpenAI is loosening restrictions on its models for cybersecurity pros (TechCrunch, 21 Dec 2026)",
       "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-21"
-    },
-    {
-      "text": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers (NASA, 21 Dec 2026)",
-      "topic": "Science news",
-      "news": true,
-      "asof": "2026-12-21"
-    },
-    {
-      "text": "When AI can outthink us, what still makes humans special? (Ars Technica, 21 Dec 2026)",
-      "topic": "AI news",
-      "news": true,
-      "asof": "2026-12-21"
-    },
-    {
-      "text": "NASA Looks Ahead to Moon Base Mission Control (NASA, 21 Dec 2026)",
-      "topic": "Science news",
       "news": true,
       "asof": "2026-12-21"
     }
